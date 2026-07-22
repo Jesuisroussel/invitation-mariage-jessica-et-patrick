@@ -394,6 +394,20 @@ footer{background:var(--royal-darkest);border-top:1px solid var(--gl);text-align
   background:linear-gradient(90deg,transparent,var(--gold),transparent);
 }
 .prog-photo-diamond{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex-shrink:0;}
+
+.zoom-link{
+  display:inline-flex;align-items:center;gap:.6rem;
+  border:1px solid var(--gold);background:var(--gt);
+  color:var(--gold-bright);font-family:'Cinzel',serif;
+  font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;
+  padding:.85rem 2rem;text-decoration:none;
+  transition:background .3s,transform .2s,box-shadow .3s;
+}
+.zoom-link:hover{
+  background:rgba(201,168,76,.25);
+  transform:translateY(-2px);
+  box-shadow:0 8px 28px rgba(201,168,76,.2);
+}
 </style>
 </head>
 <body>
@@ -539,7 +553,7 @@ footer{background:var(--royal-darkest);border-top:1px solid var(--gl);text-align
 
       <div class="prog-card rev">
         <div class="prog-time-col">
-          <span class="prog-time">11<sup>h</sup>00</span>
+          <span class="prog-time">11<sup>h</sup>30</span>
           <div class="prog-time-line"></div>
         </div>
         <div class="prog-card-body">
@@ -565,9 +579,47 @@ footer{background:var(--royal-darkest);border-top:1px solid var(--gl);text-align
           <div class="prog-icon-wrap">📖</div>
           <div class="prog-content">
             <p class="prog-tag">Cérémonie Religieuse</p>
-            <h3 class="prog-title">Salle du Royaume des Témoins de Jéhovah</h3>
+            <h3 class="prog-title">Salle du Royaume d'Egly</h3>
             <a href="https://www.google.com/maps/search/?api=1&query=10+rue+du+stade,+Egly+91520" target="_blank" class="prog-map-link">
-              <span class="prog-map-pin">📍</span> Rue Condorcet, Juvisy-sur-Orge
+              <span class="prog-map-pin">📍</span> 10 Rue du Stade, Egly
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="prog-connector rev"><div class="prog-conn-line"></div></div>
+
+      <div class="prog-card rev">
+        <div class="prog-time-col">
+          <span class="prog-time">15<sup>h</sup>00</span>
+          <div class="prog-time-line"></div>
+        </div>
+        <div class="prog-card-body">
+          <div class="prog-icon-wrap">📸</div>
+          <div class="prog-content">
+            <p class="prog-tag">Séance Photo · 15h00 – 17h30</p>
+            <h3 class="prog-title">Shooting au parc</h3>
+            <a href="https://www.google.com/maps/search/?api=1&query=Parc+de+Sceaux+92330" target="_blank" class="prog-map-link">
+              <span class="prog-map-pin">📍</span> Parc de Sceaux
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="prog-connector rev"><div class="prog-conn-line"></div></div>
+
+      <div class="prog-card rev">
+        <div class="prog-time-col">
+          <span class="prog-time">18<sup>h</sup>00</span>
+          <div class="prog-time-line"></div>
+        </div>
+        <div class="prog-card-body">
+          <div class="prog-icon-wrap">🥂</div>
+          <div class="prog-content">
+            <p class="prog-tag">Vin d'honneur</p>
+            <h3 class="prog-title">Cocktail & célébration</h3>
+            <a href="https://www.google.com/maps/search/?api=1&query=4+Rue+du+Stade,+Chevilly-la-Rue" target="_blank" class="prog-map-link">
+              <span class="prog-map-pin">📍</span> 4 Rue du Stade, Chevilly-la-Rue
             </a>
           </div>
         </div>
@@ -604,7 +656,10 @@ footer{background:var(--royal-darkest);border-top:1px solid var(--gl);text-align
       <p class="se" style="margin-bottom:1.2rem">Cérémonie à distance</p>
       <h3 class="oct">Rejoignez-nous où que vous soyez</h3>
       <p class="ocb">Pour ceux qui ne peuvent pas être présents physiquement, rejoignez-nous en ligne et partagez ce moment unique depuis chez vous.</p>
-      <span class="badge">Lien disponible prochainement</span>
+      <a href="https://us02web.zoom.us/j/86429271437?pwd=JPYP91Qz1zNwhtNEA9t0maNsD4u0bb.1" 
+   target="_blank" class="badge zoom-link">
+  <span style="font-size:1.1rem;">📹</span> &nbsp;Rejoindre la cérémonie sur Zoom
+</a>
     </div>
   </div>
 </div>
